@@ -15,6 +15,7 @@ import java.util.List;
 
         @GET
         @Produces(MediaType.APPLICATION_JSON)
+
         public List<Movie> getMovies() {
             List<Movie> movies = new ArrayList<>();
             movies.add(
